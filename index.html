@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Candy Catcher</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#121224">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Twinkling stars and gameplay canvas -->
+        <canvas id="gameCanvas" width="600" height="700"></canvas>
+
+        <!-- Top HUD Overlay -->
+        <div id="hud" class="screen-overlay hidden">
+            <div class="hud-left">
+                <div class="hud-item" id="score-display">SCORE: 0</div>
+                <div id="combo-display" class="hidden">0x Combo!</div>
+            </div>
+            <div class="hud-center">
+                <div class="hearts-container" id="hearts-display"></div>
+            </div>
+            <div class="hud-right">
+                <div class="hud-item" id="coins-display">COINS: 0</div>
+            </div>
+            <button id="pause-btn">⏸</button>
+        </div>
+
+        <!-- Menu Screen -->
+        <div id="menu-screen" class="screen-overlay">
+            <h1 class="game-title">CANDY CATCHER</h1>
+            <div class="character-preview-container">
+                <div class="character-preview-card">
+                    <canvas id="menu-char-canvas" width="120" height="120"></canvas>
+                </div>
+            </div>
+            <div class="stats-bar">
+                <div id="menu-high-score">HIGH SCORE: 0</div>
+                <div id="menu-coin-balance">💰 0 Coins</div>
+            </div>
+            <div class="menu-buttons">
+                <button id="play-btn" class="btn btn-primary">PLAY</button>
+                <button id="shop-btn" class="btn btn-secondary">CANDY SHOP</button>
+            </div>
+            <div class="menu-footer">
+                Catch candies, avoid bombs! Drag anywhere to move basket.
+            </div>
+        </div>
+
+        <!-- Shop Screen -->
+        <div id="shop-screen" class="screen-overlay hidden">
+            <div class="shop-header">
+                <button id="shop-back-btn" class="btn btn-sm btn-back">BACK</button>
+                <h2>CANDY SHOP</h2>
+                <div id="shop-coins">💰 0 Coins</div>
+            </div>
+            
+            <div class="shop-tabs">
+                <button class="shop-tab active" data-category="baskets">BASKETS</button>
+                <button class="shop-tab" data-category="characters">CHARACTERS</button>
+                <button class="shop-tab" data-category="themes">THEMES</button>
+            </div>
+
+            <div class="shop-items-list" id="shop-items-container">
+                <!-- Shop items will be injected here dynamically by JS -->
+            </div>
+        </div>
+
+        <!-- Pause Screen Overlay -->
+        <div id="pause-screen" class="screen-overlay hidden">
+            <div class="glass-card">
+                <h2>PAUSED</h2>
+                <button id="resume-btn" class="btn btn-primary">RESUME</button>
+                <button id="exit-to-menu-btn" class="btn btn-danger">MAIN MENU</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen-overlay hidden">
+            <div class="glass-card border-danger">
+                <h2 class="text-danger">GAME OVER</h2>
+                <div class="final-score" id="gameover-final-score">FINAL SCORE: 0</div>
+                <div class="high-score-banner hidden" id="new-high-score-banner">NEW HIGH SCORE!</div>
+                <div id="gameover-high-score">HIGH SCORE: 0</div>
+                <div class="coins-earned" id="gameover-coins-earned">Earned +0 Coins!</div>
+                <div id="gameover-total-balance">Total Balance: 0 Coins</div>
+                
+                <button id="restart-btn" class="btn btn-primary">PLAY AGAIN</button>
+                <button id="gameover-menu-btn" class="btn btn-secondary">MAIN MENU</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

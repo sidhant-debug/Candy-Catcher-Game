@@ -1,0 +1,46 @@
+{
+  "short_name": "Candy Catcher",
+  "name": "Candy Catcher",
+  "description": "Catch falling candies, avoid dangerous bombs, and unlock adorable characters and basket themes in this premium 120Hz arcade game.",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot.png",
+      "sizes": "600x700",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Candy Catcher Gameplay Portrait"
+    },
+    {
+      "src": "screenshot.png",
+      "sizes": "600x700",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Candy Catcher Gameplay Landscape"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#121224",
+  "theme_color": "#121224",
+  "display": "standalone",
+  "orientation": "portrait"
+}
