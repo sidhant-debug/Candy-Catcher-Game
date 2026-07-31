@@ -5,7 +5,12 @@ const ASSETS = [
   "./style.css",
   "./game.js",
   "./manifest.json",
-  "./icon.png"
+  "./icon.png",
+  "./icon_144.png",
+  "./icon_192.png",
+  "./icon_512.png",
+  "./screenshot.png",
+  "./screenshot_portrait.png"
 ];
 
 // Install Event

@@ -5,18 +5,24 @@
   "icons": [
     {
       "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon_512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon.png",
+      "src": "icon_192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon.png",
+      "src": "icon_144.png",
       "sizes": "144x144",
       "type": "image/png",
       "purpose": "any"
@@ -25,17 +31,17 @@
   "screenshots": [
     {
       "src": "screenshot.png",
-      "sizes": "600x700",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "Candy Catcher Gameplay Portrait"
-    },
-    {
-      "src": "screenshot.png",
-      "sizes": "600x700",
+      "sizes": "1318x902",
       "type": "image/png",
       "form_factor": "wide",
       "label": "Candy Catcher Gameplay Landscape"
+    },
+    {
+      "src": "screenshot_portrait.png",
+      "sizes": "600x902",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Candy Catcher Gameplay Portrait"
     }
   ],
   "start_url": "index.html",
