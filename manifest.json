@@ -48,5 +48,10 @@
   "background_color": "#121224",
   "theme_color": "#121224",
   "display": "standalone",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "id": "candy-catcher-game",
+  "categories": [
+    "games",
+    "arcade"
+  ]
 }
